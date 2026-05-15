@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi – Pinjem Apa</title>
+  <meta name="description" content="Kebijakan Privasi aplikasi Pinjem Apa oleh BalikinId. Privacy Policy for the Pinjem Apa app." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal: #0B7B69;
+      --teal-dark: #095e50;
+      --teal-light: #e0f2f1;
+      --teal-mid: #b2dfdb;
+      --cream: #f9faf8;
+      --text: #1a2620;
+      --text-muted: #5a7068;
+      --border: #d4e6e1;
+      --white: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.95);
+    }
+
+    .header-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--teal);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-icon svg { width: 20px; height: 20px; fill: white; }
+
+    .logo-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px;
+      color: var(--teal);
+    }
+
+    .lang-toggle {
+      display: flex;
+      gap: 4px;
+      background: var(--teal-light);
+      padding: 4px;
+      border-radius: 8px;
+    }
+
+    .lang-btn {
+      padding: 6px 14px;
+      border: none;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      background: transparent;
+      color: var(--teal);
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .lang-btn.active {
+      background: var(--teal);
+      color: white;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
+      padding: 72px 24px 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle at 20% 80%, rgba(255,255,255,0.06) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(255,255,255,0.04) 0%, transparent 50%);
+    }
+
+    .hero-label {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.9);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 100px;
+      border: 1px solid rgba(255,255,255,0.2);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(36px, 6vw, 52px);
+      color: white;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .hero-sub {
+      color: rgba(255,255,255,0.75);
+      font-size: 16px;
+      max-width: 480px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .hero-meta {
+      margin-top: 32px;
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.7);
+      font-size: 13px;
+    }
+
+    .meta-dot {
+      width: 6px;
+      height: 6px;
+      background: rgba(255,255,255,0.5);
+      border-radius: 50%;
+    }
+
+    /* ── MAIN CONTENT ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    /* TOC */
+    .toc {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 48px;
+    }
+
+    .toc-title {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      list-style: none;
+      counter-reset: toc;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 6px 24px;
+    }
+
+    .toc ol li {
+      counter-increment: toc;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .toc ol li::before {
+      content: counter(toc, decimal-leading-zero);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--teal);
+      opacity: 0.6;
+      flex-shrink: 0;
+    }
+
+    .toc a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .toc a:hover { color: var(--teal); }
+
+    /* SECTIONS */
+    .section {
+      margin-bottom: 48px;
+      scroll-margin-top: 80px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .section-num {
+      width: 36px;
+      height: 36px;
+      background: var(--teal);
+      color: white;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .section h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .section p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    .section ul, .section ol {
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .section li { margin-bottom: 8px; }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+
+    .card-row {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .card-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .card-row:first-child { padding-top: 0; }
+
+    .card-label {
+      font-weight: 600;
+      color: var(--teal);
+      min-width: 140px;
+      flex-shrink: 0;
+    }
+
+    .card-val { color: var(--text-muted); }
+
+    .highlight-box {
+      background: var(--teal-light);
+      border-left: 3px solid var(--teal);
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px;
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--teal-dark);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 48px 0;
+    }
+
+    /* CONTACT */
+    .contact-card {
+      background: var(--teal);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      color: white;
+    }
+
+    .contact-card h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      color: rgba(255,255,255,0.75);
+      font-size: 15px;
+      margin-bottom: 24px;
+    }
+
+    .contact-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 12px 28px;
+      border-radius: 100px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .contact-email:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .footer-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    footer p { font-size: 13px; color: var(--text-muted); }
+    footer a { color: var(--teal); text-decoration: none; }
+
+    /* LANG SWITCH */
+    [data-lang="en"] { display: none; }
+
+    body.lang-en [data-lang="id"] { display: none; }
+    body.lang-en [data-lang="en"] { display: block; }
+    body.lang-en .toc ol [data-lang="en"] { display: list-item; }
+    body.lang-en .toc ol [data-lang="id"] { display: none; }
+    body.lang-en .card-row [data-lang="en"] { display: flex; }
+
+    /* make inline spans work too */
+    span[data-lang] { display: inline; }
+    body.lang-en span[data-lang="id"] { display: none; }
+    body.lang-en span[data-lang="en"] { display: inline; }
+
+    @media (max-width: 600px) {
+      .hero { padding: 52px 20px 44px; }
+      .toc ol { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; text-align: center; }
+      .contact-card { padding: 28px 20px; }
+      .card-label { min-width: 110px; }
+    }
+
+    /* scroll animation */
+    .section {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .section.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .toc { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 6h-2.18c.07-.44.18-.88.18-1.35C18 2.53 15.48 0 12.35 0c-1.7 0-3.22.81-4.29 2.07L12 6H5.59L3.46 3.88C2.56 4.96 2 6.36 2 7.9 2 11.04 4.53 13.6 7.65 13.6H8v.4L5 20h14l-3-6v-.4h.35C19.47 13.6 22 11.04 22 7.9 22 7.2 21.87 6.56 21.67 6h-1.67zm-8-4.5c1.38 0 2.5 1.12 2.5 2.5 0 .47-.14.9-.35 1.29L11.5 2.19c.17-.12.32-.25.5-.37C12 1.7 12 1.6 12 1.5z"/>
+        </svg>
+      </div>
+      <span class="logo-name">Pinjem Apa</span>
+    </a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" id="btn-id" onclick="setLang('id')">ID</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-label">
+    <span data-lang="id">Dokumen Legal</span>
+    <span data-lang="en">Legal Document</span>
+  </div>
+  <h1>
+    <span data-lang="id">Kebijakan<br/>Privasi</span>
+    <span data-lang="en">Privacy<br/>Policy</span>
+  </h1>
+  <p class="hero-sub">
+    <span data-lang="id">Pinjem Apa oleh BalikinId — Kami menjaga privasi dan keamanan data Anda.</span>
+    <span data-lang="en">Pinjem Apa by BalikinId — We respect and protect your privacy and data.</span>
+  </p>
+  <div class="hero-meta">
+    <span class="meta-item">
+      <span class="meta-dot"></span>
+      <span data-lang="id">Berlaku: 15 Mei 2025</span>
+      <span data-lang="en">Effective: May 15, 2025</span>
+    </span>
+    <span class="meta-item">
+      <span class="meta-dot"></span>
+      <span data-lang="id">Versi 1.0</span>
+      <span data-lang="en">Version 1.0</span>
+    </span>
+    <span class="meta-item">
+      <span class="meta-dot"></span>
+      <span>BalikinId</span>
+    </span>
+  </div>
+</section>
+
+<!-- MAIN -->
+<main>
+
+  <!-- TABLE OF CONTENTS -->
+  <nav class="toc">
+    <p class="toc-title">
+      <span data-lang="id">Daftar Isi</span>
+      <span data-lang="en">Table of Contents</span>
+    </p>
+    <ol>
+      <li data-lang="id"><a href="#s1">Informasi yang Dikumpulkan</a></li>
+      <li data-lang="en"><a href="#s1">Information We Collect</a></li>
+      <li data-lang="id"><a href="#s2">Cara Penggunaan Data</a></li>
+      <li data-lang="en"><a href="#s2">How We Use Data</a></li>
+      <li data-lang="id"><a href="#s3">Penyimpanan Data</a></li>
+      <li data-lang="en"><a href="#s3">Data Storage</a></li>
+      <li data-lang="id"><a href="#s4">Berbagi Data dengan Pihak Ketiga</a></li>
+      <li data-lang="en"><a href="#s4">Third-Party Data Sharing</a></li>
+      <li data-lang="id"><a href="#s5">Hak Pengguna</a></li>
+      <li data-lang="en"><a href="#s5">User Rights</a></li>
+      <li data-lang="id"><a href="#s6">Keamanan Data</a></li>
+      <li data-lang="en"><a href="#s6">Data Security</a></li>
+      <li data-lang="id"><a href="#s7">Anak-Anak</a></li>
+      <li data-lang="en"><a href="#s7">Children's Privacy</a></li>
+      <li data-lang="id"><a href="#s8">Perubahan Kebijakan</a></li>
+      <li data-lang="en"><a href="#s8">Policy Changes</a></li>
+      <li data-lang="id"><a href="#s9">Hubungi Kami</a></li>
+      <li data-lang="en"><a href="#s9">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <!-- SECTION 1 -->
+  <div class="section" id="s1">
+    <div class="section-header">
+      <div class="section-num">01</div>
+      <h2>
+        <span data-lang="id">Informasi yang Dikumpulkan</span>
+        <span data-lang="en">Information We Collect</span>
+      </h2>
+    </div>
+
+    <p data-lang="id">Aplikasi <strong>Pinjem Apa</strong> dirancang dengan prinsip <em>privasi-pertama</em>. Kami <strong>tidak mengumpulkan</strong> data pribadi Anda ke server kami. Semua data disimpan sepenuhnya di perangkat Anda sendiri.</p>
+    <p data-lang="en">The <strong>Pinjem Apa</strong> app is built with a <em>privacy-first</em> principle. We <strong>do not collect</strong> your personal data to our servers. All data is stored entirely on your own device.</p>
+
+    <div class="card">
+      <div class="card-row">
+        <span class="card-label" data-lang="id">Data Barang</span>
+        <span class="card-label" data-lang="en">Item Data</span>
+        <span class="card-val" data-lang="id">Nama barang, kondisi, catatan — disimpan lokal di HP Anda</span>
+        <span class="card-val" data-lang="en">Item name, condition, notes — stored locally on your device</span>
+      </div>
+      <div class="card-row">
+        <span class="card-label" data-lang="id">Data Peminjam</span>
+        <span class="card-label" data-lang="en">Borrower Data</span>
+        <span class="card-val" data-lang="id">Nama dan kontak peminjam yang Anda input — disimpan lokal</span>
+        <span class="card-val" data-lang="en">Borrower name and contact you enter — stored locally</span>
+      </div>
+      <div class="card-row">
+        <span class="card-label" data-lang="id">Data Tanggal</span>
+        <span class="card-label" data-lang="en">Date Data</span>
+        <span class="card-val" data-lang="id">Tanggal pinjam & kembali — disimpan lokal di HP Anda</span>
+        <span class="card-val" data-lang="en">Loan & return dates — stored locally on your device</span>
+      </div>
+      <div class="card-row">
+        <span class="card-label" data-lang="id">Data Tidak Dikumpulkan</span>
+        <span class="card-label" data-lang="en">Not Collected</span>
+        <span class="card-val" data-lang="id">Lokasi, kamera, mikrofon, akun, email — tidak diminta</span>
+        <span class="card-val" data-lang="en">Location, camera, microphone, account, email — not requested</span>
+      </div>
+    </div>
+
+    <div class="highlight-box" data-lang="id">
+      💡 Seluruh data yang Anda masukkan tersimpan menggunakan <strong>SharedPreferences</strong> di perangkat Anda dan <strong>tidak pernah dikirim</strong> ke server manapun.
+    </div>
+    <div class="highlight-box" data-lang="en">
+      💡 All data you enter is stored using <strong>SharedPreferences</strong> on your device and is <strong>never transmitted</strong> to any server.
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 2 -->
+  <div class="section" id="s2">
+    <div class="section-header">
+      <div class="section-num">02</div>
+      <h2>
+        <span data-lang="id">Cara Penggunaan Data</span>
+        <span data-lang="en">How We Use Your Data</span>
+      </h2>
+    </div>
+    <p data-lang="id">Data yang Anda masukkan ke dalam aplikasi digunakan <strong>semata-mata</strong> untuk menjalankan fungsionalitas aplikasi, yaitu:</p>
+    <p data-lang="en">Data you enter into the app is used <strong>solely</strong> to operate the app's functionality, including:</p>
+    <ul data-lang="id">
+      <li>Menampilkan daftar barang yang Anda pinjamkan</li>
+      <li>Menghitung dan menampilkan status (aktif, terlambat, dikembalikan)</li>
+      <li>Mengingatkan Anda tentang jatuh tempo pengembalian</li>
+      <li>Menampilkan statistik ringkasan di halaman utama dan profil</li>
+    </ul>
+    <ul data-lang="en">
+      <li>Displaying the list of items you have lent out</li>
+      <li>Calculating and showing status (active, overdue, returned)</li>
+      <li>Reminding you about upcoming return due dates</li>
+      <li>Showing summary statistics on the home and profile screens</li>
+    </ul>
+    <p data-lang="id" style="margin-top:14px">Kami <strong>tidak menggunakan</strong> data Anda untuk iklan, analitik pihak ketiga, atau tujuan komersial apapun.</p>
+    <p data-lang="en" style="margin-top:14px">We <strong>do not use</strong> your data for advertising, third-party analytics, or any commercial purpose.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 3 -->
+  <div class="section" id="s3">
+    <div class="section-header">
+      <div class="section-num">03</div>
+      <h2>
+        <span data-lang="id">Penyimpanan Data</span>
+        <span data-lang="en">Data Storage</span>
+      </h2>
+    </div>
+    <p data-lang="id">Semua data aplikasi disimpan secara <strong>lokal di perangkat Anda</strong> menggunakan teknologi penyimpanan standar Android (SharedPreferences). Konsekuensinya:</p>
+    <p data-lang="en">All app data is stored <strong>locally on your device</strong> using standard Android storage technology (SharedPreferences). As a result:</p>
+    <div class="card">
+      <div class="card-row">
+        <span class="card-label" data-lang="id">Hapus Aplikasi</span>
+        <span class="card-label" data-lang="en">Uninstalling</span>
+        <span class="card-val" data-lang="id">Semua data akan terhapus permanen bersama aplikasi</span>
+        <span class="card-val" data-lang="en">All data will be permanently deleted along with the app</span>
+      </div>
+      <div class="card-row">
+        <span class="card-label" data-lang="id">Ganti HP</span>
+        <span class="card-label" data-lang="en">Device Change</span>
+        <span class="card-val" data-lang="id">Data tidak otomatis berpindah ke perangkat baru</span>
+        <span class="card-val" data-lang="en">Data does not automatically transfer to a new device</span>
+      </div>
+      <div class="card-row">
+        <span class="card-label" data-lang="id">Server</span>
+        <span class="card-label" data-lang="en">Server</span>
+        <span class="card-val" data-lang="id">Tidak ada — data tidak dikirim ke cloud manapun</span>
+        <span class="card-val" data-lang="en">None — data is not sent to any cloud service</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 4 -->
+  <div class="section" id="s4">
+    <div class="section-header">
+      <div class="section-num">04</div>
+      <h2>
+        <span data-lang="id">Berbagi Data dengan Pihak Ketiga</span>
+        <span data-lang="en">Third-Party Data Sharing</span>
+      </h2>
+    </div>
+    <p data-lang="id">Kami <strong>tidak membagikan, menjual, menyewakan, atau mengungkapkan</strong> data pribadi Anda kepada pihak ketiga manapun. Aplikasi ini tidak mengintegrasikan:</p>
+    <p data-lang="en">We <strong>do not share, sell, rent, or disclose</strong> your personal data to any third party. This app does not integrate:</p>
+    <ul data-lang="id">
+      <li>SDK analitik (seperti Firebase Analytics, Mixpanel, dll)</li>
+      <li>Jaringan iklan (seperti AdMob, Meta Audience Network, dll)</li>
+      <li>Layanan crash reporting pihak ketiga</li>
+      <li>Layanan autentikasi eksternal (Google Sign-In, Facebook Login, dll)</li>
+    </ul>
+    <ul data-lang="en">
+      <li>Analytics SDKs (such as Firebase Analytics, Mixpanel, etc.)</li>
+      <li>Advertising networks (such as AdMob, Meta Audience Network, etc.)</li>
+      <li>Third-party crash reporting services</li>
+      <li>External authentication services (Google Sign-In, Facebook Login, etc.)</li>
+    </ul>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 5 -->
+  <div class="section" id="s5">
+    <div class="section-header">
+      <div class="section-num">05</div>
+      <h2>
+        <span data-lang="id">Hak Pengguna</span>
+        <span data-lang="en">Your Rights</span>
+      </h2>
+    </div>
+    <p data-lang="id">Karena semua data tersimpan di perangkat Anda, Anda memiliki kendali penuh:</p>
+    <p data-lang="en">Because all data is stored on your device, you have full control:</p>
+    <ul data-lang="id">
+      <li><strong>Hak Akses:</strong> Anda dapat melihat semua data kapan saja melalui aplikasi</li>
+      <li><strong>Hak Hapus:</strong> Hapus item individual, atau hapus semua data melalui menu Profil → "Hapus Semua Data"</li>
+      <li><strong>Hak Portabilitas:</strong> Data ada di perangkat Anda dan bisa dikelola sendiri</li>
+      <li><strong>Hak Modifikasi:</strong> Edit informasi barang kapan saja melalui aplikasi</li>
+    </ul>
+    <ul data-lang="en">
+      <li><strong>Right to Access:</strong> You can view all your data at any time through the app</li>
+      <li><strong>Right to Delete:</strong> Delete individual items, or clear all data via Profile → "Delete All Data"</li>
+      <li><strong>Right to Portability:</strong> Your data resides on your device and is fully under your control</li>
+      <li><strong>Right to Modify:</strong> Edit any item's information at any time through the app</li>
+    </ul>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 6 -->
+  <div class="section" id="s6">
+    <div class="section-header">
+      <div class="section-num">06</div>
+      <h2>
+        <span data-lang="id">Keamanan Data</span>
+        <span data-lang="en">Data Security</span>
+      </h2>
+    </div>
+    <p data-lang="id">Keamanan data Anda bergantung pada keamanan perangkat Anda. Kami menyarankan:</p>
+    <p data-lang="en">The security of your data depends on the security of your device. We recommend:</p>
+    <ul data-lang="id">
+      <li>Mengaktifkan kunci layar (PIN, sidik jari, atau wajah) di perangkat Anda</li>
+      <li>Memperbarui sistem operasi Android secara berkala</li>
+      <li>Tidak menggunakan perangkat yang di-root untuk keamanan optimal</li>
+    </ul>
+    <ul data-lang="en">
+      <li>Enabling a screen lock (PIN, fingerprint, or face) on your device</li>
+      <li>Keeping your Android operating system updated</li>
+      <li>Avoiding rooted devices for optimal security</li>
+    </ul>
+    <div class="highlight-box" data-lang="id">
+      🔒 Karena kami tidak menyimpan data di server, tidak ada risiko kebocoran data dari sisi server kami.
+    </div>
+    <div class="highlight-box" data-lang="en">
+      🔒 Since we store no data on servers, there is zero risk of server-side data breaches from our end.
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 7 -->
+  <div class="section" id="s7">
+    <div class="section-header">
+      <div class="section-num">07</div>
+      <h2>
+        <span data-lang="id">Privasi Anak-Anak</span>
+        <span data-lang="en">Children's Privacy</span>
+      </h2>
+    </div>
+    <p data-lang="id">Aplikasi Pinjem Apa ditujukan untuk pengguna berusia <strong>13 tahun ke atas</strong>. Kami tidak secara sengaja mengumpulkan informasi dari anak-anak di bawah usia 13 tahun. Jika Anda mengetahui bahwa anak Anda menggunakan aplikasi ini dan berusia di bawah 13 tahun, silakan hubungi kami.</p>
+    <p data-lang="en">The Pinjem Apa app is intended for users aged <strong>13 and above</strong>. We do not knowingly collect information from children under 13. If you believe your child under 13 is using this app, please contact us.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 8 -->
+  <div class="section" id="s8">
+    <div class="section-header">
+      <div class="section-num">08</div>
+      <h2>
+        <span data-lang="id">Perubahan Kebijakan Privasi</span>
+        <span data-lang="en">Changes to This Policy</span>
+      </h2>
+    </div>
+    <p data-lang="id">Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Perubahan akan diberitahukan melalui:</p>
+    <p data-lang="en">We may update this Privacy Policy from time to time. Changes will be communicated through:</p>
+    <ul data-lang="id">
+      <li>Pembaruan aplikasi di Google Play Store</li>
+      <li>Perubahan tanggal "Terakhir Diperbarui" di halaman ini</li>
+    </ul>
+    <ul data-lang="en">
+      <li>App updates on the Google Play Store</li>
+      <li>Updating the "Last Updated" date on this page</li>
+    </ul>
+    <p data-lang="id" style="margin-top:14px">Kami menyarankan Anda meninjau halaman ini secara berkala untuk mengetahui perubahan terkini.</p>
+    <p data-lang="en" style="margin-top:14px">We encourage you to review this page periodically for any updates.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION 9 / CONTACT -->
+  <div class="section" id="s9">
+    <div class="contact-card">
+      <h2 data-lang="id">Ada Pertanyaan?</h2>
+      <h2 data-lang="en">Have Questions?</h2>
+      <p data-lang="id">Jika Anda memiliki pertanyaan atau kekhawatiran tentang Kebijakan Privasi ini, jangan ragu untuk menghubungi tim kami.</p>
+      <p data-lang="en">If you have any questions or concerns about this Privacy Policy, feel free to reach out to our team.</p>
+      <a href="mailto:kresnasatria160@gmail.com" class="contact-email">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        kresnasatria160@gmail.com
+      </a>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <p data-lang="id">© 2025 BalikinId. Seluruh hak dilindungi.</p>
+    <p data-lang="en">© 2025 BalikinId. All rights reserved.</p>
+    <p data-lang="id">
+      <a href="#">Kebijakan Privasi</a> &nbsp;·&nbsp;
+      Pinjem Apa v1.0.0
+    </p>
+    <p data-lang="en">
+      <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+      Pinjem Apa v1.0.0
+    </p>
+  </div>
+</footer>
+
+<script>
+  // Language switcher
+  function setLang(lang) {
+    document.body.className = lang === 'en' ? 'lang-en' : '';
+    document.getElementById('btn-id').classList.toggle('active', lang === 'id');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    localStorage.setItem('lang', lang);
+  }
+
+  // Restore language
+  const saved = localStorage.getItem('lang');
+  if (saved === 'en') setLang('en');
+
+  // Scroll animations
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.section').forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
